@@ -23,7 +23,7 @@ const translations = {
     mistakesTitle: 'Your mistakes:',
     yourAnswer: 'Your answer',
     correctAnswer: 'Correct answer',
-    error: 'Sorry, something went wrong. Please try again.',
+    error: 'Sorry, something went wrong. Please try again, or ask for fewer exercises, for example 5 instead of 10.',
     dailyLimit: "You've reached today's practice limit. Come back tomorrow!",
   },
   uk: {
@@ -50,7 +50,7 @@ const translations = {
     mistakesTitle: 'Твої помилки:',
     yourAnswer: 'Твоя відповідь',
     correctAnswer: 'Правильна відповідь',
-    error: 'Вибач, щось пішло не так. Спробуй ще раз.',
+    error: 'Вибач, щось пішло не так. Спробуй ще раз або попроси менше вправ, наприклад 5 замість 10.',
     dailyLimit: 'Денний ліміт практики вичерпано. Повертайся завтра!',
   },
 };
